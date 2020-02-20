@@ -1,4 +1,3 @@
-# NodeJS SDK CloudAPPS documentation
 
 ## Content
 <!-- toc -->
