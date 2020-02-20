@@ -1,5 +1,3 @@
-
-## Content
 <!-- toc -->
  - [Getting started](#getting-started)
    * [What is Cloudprinter NodeJS SDK?](#what-is-cloudprinter-nodejs-sdk)
