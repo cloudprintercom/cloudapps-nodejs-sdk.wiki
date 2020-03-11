@@ -86,7 +86,7 @@ cloudAppsClient.order.getList()
 ## General
 
 ### Creating an app
-The CloudApps API is designed as  the backend for integrated apps. An app could as an example be an e-commerce system integration.
+The CloudApps API is designed as the backend for integrated apps. An app could as an example be an e-commerce system integration.
 
 Each app needs to be created in the Cloudprinter.com system. Please contact the Cloudprinter.com support team for this.
 ### Authentication
@@ -133,7 +133,7 @@ oAuth2.getAccessToken(code)
 ```
 ### Error Handling
 #### API errors.
-Errors can happen for many reasons: an expired token, or just used a invalid argument. In these cases, the returned Promise will reject with an Error. You should catch the error and use the information it contains to decide how your app can proceed.
+Errors can happen for many reasons: an expired token, or just used an invalid argument. In these cases, the returned Promise will reject with an Error. You should catch the error and use the information it contains to decide how your app can proceed.
 ```
 const CloudApps = require('@cloudprinter/cloudapps');
 
@@ -192,7 +192,7 @@ cloudAppsClient.order.getInfo(orderReference)
 
 ```
 #### Add order
-Add a new order including one or more items, addresses, options, and files. Files should be added with a URL from where Cloudprinter can fetch the files when the order has been accepted. An MD5 hash of the file is not required, but if you have one it will save you time on calculating.
+Add a new order including one or more items, addresses, options, and files. Files should be added with a URL from where Cloudprinter.com can fetch the files when the order has been accepted. An MD5 hash of the file is not required, but if you have one it will save you time on calculating.
 Look for more details in [Documentation](http://docs.cloudprinter.com/connected-apps/cloudapps-api-v1-0/#add-order).
 ```
 const CloudApps = require('@cloudprinter/cloudapps');
@@ -265,7 +265,7 @@ cloudAppsClient.order.create(data)
 
 ```
 #### Reorder
-Reorders use the regular order create method, they just require a few extra parameters. Reorders are done on item level. Only items from a single order can be included in a reorder.
+Reorders use the regular order create method, they just require a few extra parameters. Reorders are done on the item level. Only items from a single order can be included in a reorder.
 Look for more details in [Documentation](http://docs.cloudprinter.com/client/how-to-make-a-reorder/).
 ```
 const CloudApps = require('@cloudprinter/cloudapps');
@@ -377,7 +377,7 @@ cloudAppsClient.order.getLog(orderReference)
 
 ```
 #### Order quote
-Request order quote. Cloudprinter provides a quote on product prices, shipping options, and shiping prices through the quote API endpoint. Each quote request returns both product prices and shipping options with pricing. Each quote has its unique hash, which has to be included in the order.
+Request an order quote. Cloudprinter.com provides a quote on product prices, shipping options, and shipping prices through the quote API endpoint. Each quote request returns both product prices and shipping options with pricing. Each quote has its unique hash, which has to be included in the order.
 A quote is valid for 48 hours.
 ```
 const CloudApps = require('@cloudprinter/cloudapps');
@@ -475,9 +475,9 @@ cloudAppsClient.product.getInfo(productReference)
     });
 ```
 ### Webhook
-CloudSignal Webhooks are used to deliver signals from Cloudprinter and the productions back to the partner.
+CloudSignal Webhooks are used to deliver signals from Cloudprinter.com and the productions back to the partner.
 #### Subscribe
-To create a new CloudSignal subscription you should register a URL and CloudApps will create a new CloudSignal Webhooks configuration. This can also be found in the Cloudprinter admin dashboard.
+To create a new CloudSignal subscription you should register a URL and CloudApps will create a new CloudSignal Webhooks configuration. This can also be found in the Cloudprinter.com admin dashboard.
 ```
 const cloudApps = require('@cloudprinter/cloudapps');
 
@@ -532,7 +532,7 @@ cloudAppsClient.shipping.getLevels()
 
 ```
 #### List shipping countries
-Request a list of shipping countries that are supported in the cloudprinter.
+Request a list of shipping countries that are supported in the Cloudprinter.com.
 ```
 const CloudApps = require('@cloudprinter/cloudapps');
 
@@ -549,7 +549,7 @@ cloudAppsClient.shipping.getCountries()
 
 ```
 #### List shipping states
-Request a list of shipping states that are supported in the cloudprinter.
+Request a list of shipping states that are supported in the Cloudprinter.com.
 ```
 const CloudApps = require('@cloudprinter/cloudapps');
 
@@ -632,4 +632,4 @@ cloudAppsClient.price.lookup(data)
 ## Getting help
 If you get stuck, we're here to help. The following are the best ways to get assistance working through your issue:
     - [Issue Tracker](https://github.com/cloudprintercom/cloudapps-nodejs-sdk/issues) for feature requests and bug reports
-- Email us in Cloudprinter developer support: support@cloudprinter.com
+- Email us in Cloudprinter.com developer support: support@cloudprinter.com
