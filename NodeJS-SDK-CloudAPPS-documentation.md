@@ -32,9 +32,6 @@
 		- [Get info](#get-info)
 	* [Price](#price)
 		- [Lookup](#get-info)
-	* [CloudSignal](#cloudsignal)
-		- [Handle a single signal](#handle-single-signal)
-		- [Handle multiple signals](#handle-multiple-signals)
   -  [Getting help](#getting_help)
 <!-- tocstop -->
 
